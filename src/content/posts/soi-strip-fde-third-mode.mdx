@@ -2,14 +2,14 @@
 title: "500 nm 条形波导里不该留下的第三个模"
 description: "220 nm SOI、宽 500 nm 的条形波导在 1550 nm 下，FDE 会多给一个接近氧化硅折射率的解。那不是导模。"
 pubDate: 2026-11-17
-tags: ["MODE", "FDE", "SOI", "Waveguide"]
+tags: ["FDE", "SOI", "Waveguide"]
 category: "siph"
 featured: false
 draft: false
 ---
 
 220 nm 的 SOI，条宽 500 nm，全刻蚀，埋在氧化硅里，波长 1550 nm。
-我在 Ansys Lumerical MODE 里对这个截面做 FDE，求解器交回三个模。
+我对这个截面做 FDE 本征模求解，求解器交回三个模。
 前两个是导模。第三个的 neff 贴着二氧化硅，还带着大约 −1.5 dB/cm 的负损耗。
 **那不是导模。**
 

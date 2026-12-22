@@ -2,14 +2,14 @@
 title: "The third mode a 500 nm strip should not have kept"
 description: "On 220 nm SOI, a fully etched strip 500 nm wide, at 1550 nm, FDE hands back an extra solution sitting near the oxide index. That is not a guided mode."
 pubDate: 2026-11-17
-tags: ["MODE", "FDE", "SOI", "Waveguide"]
+tags: ["FDE", "SOI", "Waveguide"]
 category: "siph"
 featured: false
 draft: false
 ---
 
 220 nm SOI, a strip 500 nm wide, fully etched, buried in oxide, wavelength 1550 nm.
-I ran FDE on that cross-section in Ansys Lumerical MODE, and the solver handed back three modes.
+I ran a 2D FDE eigenmode solve on that cross-section, and the solver handed back three modes.
 The first two are guided. The third has an neff stuck to the silica, and about −1.5 dB/cm of negative loss.
 **That is not a guided mode.**
 

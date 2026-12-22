@@ -9,8 +9,8 @@ const locale = useLocale(Astro.currentLocale, Astro.url.pathname);
 const c = useUI(locale).comments;
 const endpoint = `https://formsubmit.co/ajax/${SITE.email}`;
 const subjectTemplate = locale === 'zh'
-  ? '[FIERCEMAN · JOURNAL] 留言来自 {name}'
-  : '[FIERCEMAN · JOURNAL] Note from {name}';
+  ? '[PhyHarness.Journal] 留言来自 {name}'
+  : '[PhyHarness.Journal] Note from {name}';
 const copy = {
   errName: c.errName,
   errShort: c.errShort,

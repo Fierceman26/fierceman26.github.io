@@ -2,7 +2,7 @@
 title: "Why light stays in a waveguide"
 description: "Starting from a transverse electromagnetic wave in a uniform medium: why a silicon strip can keep the optical field inside the core, and what TE0 and TM0 actually are on a 220 nm SOI strip."
 pubDate: 2026-11-17
-tags: ["Waveguide", "TE", "TM", "FDE", "MODE"]
+tags: ["Waveguide", "TE", "TM", "FDE"]
 category: "siph"
 featured: false
 draft: false
@@ -72,7 +72,7 @@ In the solve from the previous note, the third root had neff = 1.492897, stuck a
 
 The strip is uniform along z. Substitute the phase factor above into Maxwell's equations, and the portrait on the cross-section and β lock each other: only certain portraits fit certain values of β. This is an eigenvalue problem. The eigenvalue is neff, which is β / k<sub>0</sub>. The eigenvector is the distribution of the electric and magnetic fields on the xy plane.
 
-FDE is the finite-difference eigenmode method. Draw xy as a mesh, replace derivatives with differences, and the eigenvalue problem becomes a matrix. That is what the FDE solver in Lumerical MODE does. It looks at the cross-section: which shapes can propagate without deforming.
+FDE is the finite-difference eigenmode method. Draw xy as a mesh, replace derivatives with differences, and the eigenvalue problem becomes a matrix. That is what a cross-sectional FDE solver does. It looks at the cross-section: which shapes can propagate without deforming.
 
 This note does not run the sweep again. It only sets down, as a coordinate, the one example that has already been checked: 220 nm SOI, a fully etched strip, 500 nm wide, wavelength 1550 nm, silicon and silica both from Palik.
 

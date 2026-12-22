@@ -9,7 +9,7 @@ import { glob } from 'astro/loaders';
 //   description: 摘要，列表页和首页 featured 卡片用
 //   pubDate:     发布日期（必填）
 //   updatedDate: 修订日期（可选）
-//   tags:        标签数组（["ADS", "SIPro"]）
+//   tags:        标签数组（["SI", "PI"]）
 //   category:    一级分类（首页类目过滤用）
 //   featured:    是否置顶为首页 hero 文章
 //   draft:       true 时构建不出现在列表

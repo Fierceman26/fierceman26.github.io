@@ -11,14 +11,14 @@ then travels as light. In that architecture the EOE budget (electrical → optic
 because **nonlinearity at the optical end, detector noise, and the limited SNR of an analog receive front end**
 stack together, and there is not much room left for digital equalization.
 
-Below are a few terms I keep dropping when I run a budget in the ADS Photonics Designer Suite.
+Below are a few terms I keep dropping when I run a budget in an electro-optical system simulator.
 
 ## 1. Process drift of the MZM bias point
 
 In theory an MZM sits at the quadrature bias point (the Q-point), where the small-signal linearity is best.
 In practice the bias point drifts with temperature, wavelength, and the modulator's own thermo-optic coefficient.
 
-If ADS is given only an ideal MZM, the budget comes out **2–3 dB** too optimistic.
+If the simulator is given only an ideal MZM, the budget comes out **2–3 dB** too optimistic.
 In OMA (optical modulation amplitude) that is a 30–50% loss.
 
 The right way to do this in a system simulation:
@@ -46,7 +46,7 @@ Which is to say **the TIA is the dominant noise source**, not the PD. The budget
 If the receiver has a CDR, the BER after retiming is not only the voltage noise of the eye.
 It is also the jitter of the **sampling instant**.
 
-In the ADS envelope simulator, above a 30 GHz baud rate, CDR jitter
+In an envelope simulator, above a 30 GHz baud rate, CDR jitter
 is usually on the order of 0.5–1 ps RMS. On a UI whose eye is 16 ps wide, that is **3–6%**,
 and it comes straight out of the timing margin.
 
@@ -85,4 +85,4 @@ Take that number off the OMA you actually have, and what remains is the window i
 ---
 
 An optical I/O budget is tight not because any single term is terrible, but because **none of them can be skipped**.
-The next note will be the concrete steps for building this budget model in ADS Photonics, starting from the official MZM_EOE example.
+The next note will walk through the concrete modeling steps and calibration boundaries for this EOE link budget.

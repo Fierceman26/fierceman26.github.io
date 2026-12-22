@@ -1,4 +1,4 @@
-/* FIERCEMAN · JOURNAL
+/* PhyHarness.Journal
    Documents are network-first, so a GitHub Pages deploy is picked up on the
    next online visit instead of pinning the shell. Already-opened pages stay in
    journal-pages across deploys and are what offline reading serves.

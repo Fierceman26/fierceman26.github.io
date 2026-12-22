@@ -39,7 +39,7 @@ import '~/styles/siph-widgets.css';
           <rect class="hot" x="154" y="48" width="24" height="60"></rect>
           <text class="solver-label solver-label--accent" x="146" y="128">截面</text>
         </svg>
-        <p class="cpo-note">截面沿 z 不变，解本征模：传播常数、场形和偏振。射频里对应 HFSS 端口上的二维本征模。</p>
+        <p class="cpo-note">截面沿 z 不变，解本征模：传播常数、场形和偏振。射频里对应三维有限元波导端口上的二维本征模。</p>
         <p class="cpo-note">截面沿 z 在变的器件，不要只用 FDE。</p>
       </div>
     </div>
@@ -73,7 +73,7 @@ import '~/styles/siph-widgets.css';
           <text class="solver-label solver-label--accent" x="170" y="126" text-anchor="middle">×</text>
           <rect class="ink" x="80" y="132" width="180" height="20"></rect>
         </svg>
-        <p class="cpo-note">每一层是均匀薄层，整段响应是传递矩阵或 ABCD 相乘。射频里就是 ADS 里把 ABCD / T 矩阵串起来。</p>
+        <p class="cpo-note">每一层是均匀薄层，整段响应是传递矩阵或 ABCD 相乘。射频里就是把多段传输线 ABCD / T 矩阵串起来。</p>
         <p class="cpo-note">500 nm 的硅条不是一维薄膜，除非已经化成有效一维模型。那个模型通常来自 FDE。</p>
       </div>
     </div>
@@ -98,8 +98,8 @@ import '~/styles/siph-widgets.css';
           <path class="accent" d="M246 96 L268 40"></path>
           <path class="accent" d="M262 46 L268 40 L260 38"></path>
         </svg>
-        <p class="cpo-note">光栅和向空气辐射，要在时空网格上直接推进麦克斯韦方程。射频里最接近的是时域全波，例如 CST。</p>
-        <p class="cpo-note">这不是 ADS 电路瞬态，也不是 HFSS 里常用的频域有限元扫频。又长又缓、EME 能走完的波导电路，不必用它。</p>
+        <p class="cpo-note">光栅和向空气辐射，要在时空网格上直接推进麦克斯韦方程。射频里最接近的是三维时域全波电磁仿真。</p>
+        <p class="cpo-note">这不是集总电路瞬态仿真，也不是频域有限元（FEM）逐点扫频。又长又缓、EME 能走完的波导电路，不必用它。</p>
       </div>
     </div>
   </div>

@@ -11,14 +11,14 @@ category: "eoe"
 原因是 **光端的非线性 + 探测器噪声 + 模拟接收前端的有限 SNR**
 叠在一起，留给数字均衡的空间不大。
 
-下面记几个我在 ADS Photonics Designer Suite 里跑 budget 时容易漏掉的项。
+下面记几个我在光电系统链路仿真里跑 budget 时容易漏掉的项。
 
 ## 1. MZM 偏置点的工艺漂移
 
 理论上 MZM 应该工作在正交偏置点（Q-point），让 small-signal 线性度最佳。
 实际上偏置点会随温度、波长、调制器内部 thermo-optic 系数漂动。
 
-ADS 里如果只用一个 ideal MZM，budget 会偏乐观 **2–3 dB**。
+系统仿真里如果只用一个 ideal MZM，budget 会偏乐观 **2–3 dB**。
 对应到 OMA（Optical Modulation Amplitude）就是 30–50% 的损失。
 
 在 system simulation 里做这件事的正确方式：
@@ -46,7 +46,7 @@ ADS 里如果只用一个 ideal MZM，budget 会偏乐观 **2–3 dB**。
 如果接收端有 CDR，retiming 之后的 BER 不只看眼图的电压噪声，
 还要看 **采样时刻** 的抖动。
 
-ADS 的 envelope simulator 在 30 GHz 以上波特率时，CDR jitter
+包络仿真器在 30 GHz 以上波特率时，CDR jitter
 通常是 0.5–1 ps RMS 量级 —— 这在眼宽 16 ps 的 UI 上是 **3–6%**，
 直接吃到 timing margin 里。
 
@@ -85,5 +85,4 @@ Margins
 ---
 
 光 I/O 的 budget 之所以紧，不是单项有多坏，而是 **每一项都不能省**。
-下一篇打算写在 ADS Photonics 里搭这个 budget 模型的具体步骤 —— 用 MZM_EOE
-官方案例改起。
+下一篇打算写搭建这个 EOE 链路 budget 模型的具体建模步骤与参数校准边界。

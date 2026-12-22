@@ -2,7 +2,7 @@
 title: "第七章：锗里的 48.9 µm，不是探测器的长度"
 description: "对应《硅光子设计：从器件到系统》第七章。1.00 µm × 0.50 µm 的 Palik 锗放在 500 nm 硅条上。已经在锗基模里的光，10 dB 要 48.9 µm；从硅条进来的光被拆进多个模，20 µm 只吸收入射功率的 0.56。自定掺杂 pin 的电容是 0.97 fF/µm。"
 pubDate: 2026-12-01T09:00:00
-tags: ["detector", "germanium", "FDE", "EME", "CHARGE"]
+tags: ["detector", "germanium", "FDE", "EME", "TCAD"]
 category: "siph"
 featured: false
 draft: false
@@ -24,7 +24,7 @@ draft: false
 
 ## 已经在锗里的那一个模
 
-同一套 Lumerical 2026 R1、MODE 二维 FDE。硅条 500 nm × 220 nm。锗放在硅条正上方，宽 1.00 µm，厚 0.50 µm，材料名 `Ge (Germanium) - Palik`。1550 nm 下 n = **4.275**，k = **0.00567**。背景是氧化硅，没有硅衬底，也没有金属。
+沿用同一套二维 FDE 截面求解器。硅条 500 nm × 220 nm。锗放在硅条正上方，宽 1.00 µm，厚 0.50 µm，材料采用 `Ge (Germanium) - Palik`。1550 nm 下 n = **4.275**，k = **0.00567**。背景是氧化硅，没有硅衬底，也没有金属。
 
 12 个模式的有效折射率在 2.77 到 4.03 之间，能量主要在锗里。基模 mode1 是 TE，n<sub>eff</sub> = **4.0337**，TE 分数 0.999。|E|<sup>2</sup> 有 95.9% 在锗里、1.9% 在硅里。
 

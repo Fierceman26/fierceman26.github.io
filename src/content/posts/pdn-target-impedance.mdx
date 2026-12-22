@@ -2,7 +2,7 @@
 title: "PDN target impedance 的两个常见误读"
 description: "Z_target = V_ripple / I_transient 是 PDN 设计的起点公式，但工程师常常把这个数字理解错。一次错读就能让 PI 仿真和实测差出一个数量级。"
 pubDate: 2026-04-15
-tags: ["PI", "PDN", "Decoupling", "PIPro"]
+tags: ["PI", "PDN", "Decoupling"]
 category: "hsd"
 ---
 
@@ -31,7 +31,7 @@ PDN 看到的真实激励是**电流的导数** —— 一个 di/dt 阶跃产生
 | `I_transient`（用于 Z_target） | **8 A**，不是 50 A |
 
 如果你拿 50 A 去算 Z_target，会得到一个**比真实需要小 6 倍**的数字。
-意味着你会过度堆电容，PIPro 跑出来 PDN 看起来完美 ——
+意味着你会过度堆电容，PDN 阻抗仿真跑出来看起来完美 ——
 但实测纹波还是大，因为问题在更高频段（di/dt 那里）。
 
 ## 误读 2：`V_ripple` 不是 datasheet 的 tolerance
@@ -71,11 +71,11 @@ Z_target = 8 mV / 10 A = 0.8 mΩ
 - 封装级电容 + 片上电容主导高频段
 - 任何一个频段缺失，都会在 ASIC 看到瞬态电压跌落
 
-## PIPro 仿真时容易忽略的项
+## PDN 仿真时容易忽略的项
 
-跑 PIPro 时除了 |Z| < Z_target 的可视化，还有几件事值得专门看：
+跑 PDN 阻抗仿真时除了 |Z| < Z_target 的可视化，还有几件事值得专门看：
 
-1. **anti-resonance 峰值**：相邻电容之间会有谐振点，PIPro 默认会画但容易被忽略
+1. **anti-resonance 峰值**：相邻电容之间会有谐振点，阻抗曲线上会直接画出来，但容易被忽略
 2. **VRM 的输出阻抗**：默认仿真常常把 VRM 当作理想短路，实际上它有一个 inductive 输出
 3. **封装 + 焊球**：片外 PDN 看起来完美的设计，加上封装后高频段全废
 
@@ -84,5 +84,5 @@ Z_target = 8 mV / 10 A = 0.8 mΩ
 PI 设计是一个**全频段**的工程问题。任何一个频段不达标，
 ASIC 看到的瞬态电压都会跑出 budget。
 
-下次我们看一个具体案例：在 PIPro 里搭一个 GDDR6 的 PDN，
+下次我们看一个具体案例：搭一个 GDDR6 的 PDN 阻抗模型，
 看 anti-resonance 是怎么把 |Z| 推过 target 的。

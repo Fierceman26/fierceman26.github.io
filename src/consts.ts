@@ -2,8 +2,8 @@
 // 部署到 GitHub Pages 时 SITE 同步改成自己的地址
 
 export const SITE = {
-  title: 'FIERCEMAN · JOURNAL',
-  shortTitle: 'FIERCEMAN',
+  title: 'PhyHarness.Journal',
+  shortTitle: 'PhyHarness.Journal',
   // 副标题用衬线斜体在 hero 区展示
   tagline: 'Notes on signal integrity, silicon photonics, and the small details that make EDA work.',
   // 中文副标题，鼠标 hover 显示
@@ -54,7 +54,7 @@ export const CATEGORIES = [
     subtitle: 'Silicon Photonics',
     tagline: 'Strip waveguides, couplers, and the device-level work that feeds an optical link.',
     taglineZh: '条形波导、耦合器，以及支撑光链路的器件级设计。',
-    keywords: ['SOI', 'MODE', 'waveguide', 'FDE', 'PIC'],
+    keywords: ['SOI', 'waveguide', 'FDE', 'EME', 'FDTD', 'PIC'],
   },
   {
     slug: 'gezhi',

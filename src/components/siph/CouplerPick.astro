@@ -42,7 +42,7 @@ import '~/styles/siph-widgets.css';
 
   <div class="siph-widget__stage">
     <div class="cpo-stage-pad">
-      <svg class="cpo-svg coupler-svg" viewBox="0 0 340 200" role="img" aria-label="TE0 直通和交叉透过随直段长度变化。10.447 微米是这次 varFDTD 全器件里的 50/50，不是流片直段。FDE 给出的一半耦合长度 18.963 微米在更右边。">
+      <svg class="cpo-svg coupler-svg" viewBox="0 0 340 200" role="img" aria-label="TE0 直通和交叉透过随直段长度变化。10.447 微米是这次 2.5D-FDTD 全器件里的 50/50，不是流片直段。FDE 给出的一半耦合长度 18.963 微米在更右边。">
         <line class="faint" x1="40" y1="16" x2="324" y2="16"></line>
         <line class="faint" x1="40" y1="51" x2="324" y2="51"></line>
         <line class="faint" x1="40" y1="86" x2="324" y2="86"></line>
@@ -129,7 +129,7 @@ import '~/styles/siph-widgets.css';
       </div>
       <div class="cpo-panel" data-panel="l10447">
         <p class="coupler-readout">TE0，L = 10.447 µm · T<sub>through</sub> = 0.488585 · T<sub>cross</sub> = 0.480795 · 0.1351 dB</p>
-        <p class="cpo-note">varFDTD 全器件里的 50/50，分光 50.40% / 49.60%。同一几何的 TM0 是 0.624966 / 0.150251，不是 50/50。无 S 弯的三维拟合大约 37.4 µm。这里的 10.447 µm 不是流片直段。</p>
+        <p class="cpo-note">2.5D-FDTD 全器件里的 50/50，分光 50.40% / 49.60%。同一几何的 TM0 是 0.624966 / 0.150251，不是 50/50。无 S 弯的三维拟合大约 37.4 µm。这里的 10.447 µm 不是流片直段。</p>
       </div>
       <div class="cpo-panel" data-panel="l12">
         <p class="coupler-readout">TE0，L = 12 µm · T<sub>through</sub> = 0.391906 · T<sub>cross</sub> = 0.574034 · 0.1505 dB</p>
@@ -137,11 +137,11 @@ import '~/styles/siph-widgets.css';
       </div>
       <div class="cpo-panel" data-panel="l18">
         <p class="coupler-readout">TE0，L = 18 µm · T<sub>through</sub> = 0.091475 · T<sub>cross</sub> = 0.883600 · 0.1096 dB</p>
-        <p class="cpo-note">靠近 FDE 的 L<sub>c</sub>/2 = 18.963 µm。在这次 varFDTD 全器件里，交叉已经很高。不要把和 FDE 的差距拆成 S 弯一份、算法一份。</p>
+        <p class="cpo-note">靠近 FDE 的 L<sub>c</sub>/2 = 18.963 µm。在这次 2.5D-FDTD 全器件里，交叉已经很高。不要把和 FDE 的差距拆成 S 弯一份、算法一份。</p>
       </div>
       <div class="cpo-panel" data-panel="l22">
         <p class="coupler-readout">TE0，L = 22 µm · T<sub>through</sub> = 0.005038 · T<sub>cross</sub> = 0.987016 · 0.0346 dB</p>
-        <p class="cpo-note">接近完全交叉。若用单段 sin² 模型粗估，varFDTD 这边的 L<sub>c</sub> 大约 24.6 µm。那是相位分支和等效耦合假设下的估计，不是仿真输出里单独拆出的分解。三维无 S 弯的拟合大约是 37.4 µm。</p>
+        <p class="cpo-note">接近完全交叉。若用单段 sin² 模型粗估，2.5D-FDTD 这边的 L<sub>c</sub> 大约 24.6 µm。那是相位分支和等效耦合假设下的估计，不是仿真输出里单独拆出的分解。三维无 S 弯的拟合大约是 37.4 µm。</p>
       </div>
     </div>
   </div>
@@ -153,6 +153,6 @@ import '~/styles/siph-widgets.css';
   </ul>
   <p class="siph-widget__credit">Fierceman · fierceman26.github.io</p>
   <figcaption>
-    圆点来自这一次 varFDTD 全器件扫描，含两端 S 弯。10.447 µm 是插值后再实跑确认的 50/50，分光 50.40% / 49.60%，不是流片直段。紫色虚线是 FDE 均匀直段的 L<sub>c</sub>/2 = 18.963 µm。TM0 只有同一几何下的两个对照点。若用单段 sin² 模型把这条曲线粗估成 L<sub>c</sub> ≈ 24.6 µm，那只是估计，不是仿真输出里单独拆出的分解。无 S 弯的三维拟合大约是 37.4 µm，网格还没有做收敛。
+    圆点来自这一次 2.5D-FDTD 全器件扫描，含两端 S 弯。10.447 µm 是插值后再实跑确认的 50/50，分光 50.40% / 49.60%，不是流片直段。紫色虚线是 FDE 均匀直段的 L<sub>c</sub>/2 = 18.963 µm。TM0 只有同一几何下的两个对照点。若用单段 sin² 模型把这条曲线粗估成 L<sub>c</sub> ≈ 24.6 µm，那只是估计，不是仿真输出里单独拆出的分解。无 S 弯的三维拟合大约是 37.4 µm，网格还没有做收敛。
   </figcaption>
 </figure>

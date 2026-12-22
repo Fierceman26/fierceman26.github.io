@@ -61,7 +61,7 @@ export const ui = {
     colophon: '后记',
     typeset: '字体为 Fraunces 与 Inter。使用 Astro 构建，部署在 GitHub Pages。',
     rights: '保留所有权利',
-    journalName: 'Fierceman 日志',
+    journalName: 'PhyHarness.Journal',
     nav: [
       { label: '写作', href: '/posts/' },
       { label: '栏目', href: '/categories/' },
@@ -152,7 +152,7 @@ export const ui = {
       errActivation: '通道正在激活，稍后再试。',
       errSend: '没发出去，稍后再试。',
       errNet: '网络没通，重试一次。',
-      subject: (name: string) => `[FIERCEMAN · JOURNAL] 留言来自 ${name}`,
+      subject: (name: string) => `[PhyHarness.Journal] 留言来自 ${name}`,
     },
   },
   en: {
@@ -169,7 +169,7 @@ export const ui = {
     colophon: 'Colophon',
     typeset: 'Typeset in Fraunces & Inter. Built with Astro, deployed on GitHub Pages.',
     rights: 'All rights reserved.',
-    journalName: 'The Fierceman Journal',
+    journalName: 'PhyHarness.Journal',
     nav: [
       { label: 'Writing', href: '/posts/' },
       { label: 'Sections', href: '/categories/' },
@@ -261,7 +261,7 @@ export const ui = {
       errActivation: 'The channel is still activating. Try again later.',
       errSend: 'It did not go out. Try again later.',
       errNet: 'The network did not connect. Retry.',
-      subject: (name: string) => `[FIERCEMAN · JOURNAL] Note from ${name}`,
+      subject: (name: string) => `[PhyHarness.Journal] Note from ${name}`,
     },
   },
 } as const;

@@ -38,17 +38,18 @@ const description = locale === 'zh'
         <>
           <h2>这个站是什么</h2>
           <p>
-            <em>The Fierceman Journal</em> 是一份个人技术笔记，主要记录我在
-            ADS、SIPro、EMPro 以及与之相关的 Python 自动化工作中遇到的细节、
+            <em>PhyHarness.Journal</em> 是一份个人工程技术日志，主要记录我在高速数字、
+            多物理场仿真、硅光器件以及 Python 工程自动化工作中遇到的底层物理细节、
             踩过的坑，和那些"看起来理所当然但跑起来不对"的经验。
           </p>
           <p>
-            内容覆盖：信号完整性 (SI) 与电源完整性 (PI)、系统级光电链路、
-            硅光器件、EM 求解器的工程化使用、ADS 自动化 API（含 EMPro / RFPro / SIPro）、
-            以及偶尔的工具开发与 MCP server 实验。
+            内容覆盖：信号完整性 (SI) 与电源完整性 (PI)、系统级光电链路（EOE）、
+            硅光器件（FDE / EME / FDTD）、电磁与多物理场仿真方法论、
+            以及开源硬件验证架构与 AI 工程实践。
           </p>
           <p>
-            硅光这一支记的是器件。条形波导、耦合器，用 Lumerical MODE 的 FDE 来算，
+            硅光这一支记的是器件。条形波导、耦合器与光栅，采用二维截面本征模（FDE）、
+            本征模展开（EME）与时域有限差分（FDTD）等通用物理算法来拆解，
             读书路径跟着 Chrostowski 与 Hochberg 的
             <em>Silicon Photonics Design</em>。
             器件归 SiPh；MZM、TIA 和链路 budget 仍归 EOE。
@@ -67,8 +68,8 @@ const description = locale === 'zh'
             也可以直接邮件联系：<a href={`mailto:${SITE.email}`}>{SITE.email}</a>。
           </p>
           <p>
-            如果你在做 ADS / EMPro 自动化，或者在折腾 SIPro 的奇怪行为，
-            欢迎聊聊。硅光器件（MODE / FDE）上的具体问题，同样欢迎。
+            如果你在做高速 SI/PI、多物理场仿真流程自动化，或者在研究硅光器件
+            （FDE / EME / FDTD）的具体物理问题，欢迎随时交流。
           </p>
 
           <h2>后记</h2>
@@ -92,20 +93,20 @@ const description = locale === 'zh'
         <>
           <h2>What this site is</h2>
           <p>
-            <em>The Fierceman Journal</em> is a personal engineering notebook.
-            It keeps the details I run into while working in ADS, SIPro, EMPro,
-            and the Python that automates them — the pits, and the things that
-            look obvious until they refuse to run.
+            <em>PhyHarness.Journal</em> is a personal engineering notebook.
+            It keeps the details I run into across high-speed digital, multiphysics
+            simulation, silicon photonics, and Python workflow automation — the pits,
+            and the things that look obvious until they refuse to run.
           </p>
           <p>
             The ground it covers: signal integrity and power integrity,
-            system-level electro-optical links, silicon photonic devices,
-            the engineering use of EM solvers, the ADS automation APIs
-            (EMPro, RFPro, SIPro), and the occasional tool or MCP server experiment.
+            system-level electro-optical links (EOE), silicon photonic devices
+            (FDE / EME / FDTD), multiphysics modeling methodology,
+            and open-source hardware verification harnesses.
           </p>
           <p>
-            The silicon-photonics line is about devices. Strip waveguides and
-            couplers, solved with the FDE solver in Lumerical MODE, read along
+            The silicon-photonics line is about devices. Strip waveguides,
+            couplers, and gratings analyzed via FDE, EME, and FDTD, read along
             Chrostowski and Hochberg's <em>Silicon Photonics Design</em>.
             Devices belong to SiPh. An MZM, a TIA, and a link budget still belong to EOE.
           </p>
@@ -123,9 +124,9 @@ const description = locale === 'zh'
             Or write directly: <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.
           </p>
           <p>
-            If you are automating ADS or EMPro, or chasing some strange SIPro
-            behavior, I would like to hear it. Concrete questions on silicon
-            photonic devices (MODE / FDE) are welcome too.
+            If you are working on high-speed SI/PI, multiphysics workflow automation,
+            or concrete silicon-photonics device questions (FDE / EME / FDTD),
+            I would like to hear from you.
           </p>
 
           <h2>Colophon</h2>

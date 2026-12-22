@@ -1,7 +1,7 @@
 {
   "id": "/",
-  "name": "FIERCEMAN · JOURNAL",
-  "short_name": "FIERCEMAN",
+  "name": "PhyHarness.Journal",
+  "short_name": "PhyHarness.Journal",
   "description": "个人技术博客 —— 信号完整性 / 硅光器件与链路 / EDA 自动化与笔记。",
   "lang": "zh-CN",
   "dir": "ltr",

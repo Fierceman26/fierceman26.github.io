@@ -2,7 +2,7 @@
 title: "光为什么会走在波导里"
 description: "从均匀介质里的横电磁波讲起，说明一根硅条为什么能把光场留在芯层里，以及 220 nm SOI 条上的 TE0 和 TM0 究竟是什么。"
 pubDate: 2026-11-17
-tags: ["Waveguide", "TE", "TM", "FDE", "MODE"]
+tags: ["Waveguide", "TE", "TM", "FDE"]
 category: "siph"
 featured: false
 draft: false
@@ -72,7 +72,7 @@ neff 越靠近包层，掉得越慢，尾巴越长，芯对场的掌握越弱。
 
 条沿 z 是均匀的。把上面那个相位因子代进麦克斯韦方程，截面上的肖像和 β 就互相锁定：只有某些肖像配得上某些 β。这是一个本征值问题。本征值是 neff，也就是 β / k<sub>0</sub>。本征矢是电场和磁场在 xy 平面上的分布。
 
-FDE 是 finite-difference eigenmode。把 xy 画成网格，用差分代替导数，本征值问题变成一个矩阵。Lumerical MODE 里的 FDE 求解器做的就是这件事。它看的是截面：哪些形状可以不变形地传播。
+FDE 是 finite-difference eigenmode。把 xy 画成网格，用差分代替导数，本征值问题变成一个矩阵。截面 FDE 求解器做的就是这件事。它看的是截面：哪些形状可以不变形地传播。
 
 这一篇不重新做扫描。只把已经对过的那一个例子放在这里当坐标：220 nm SOI，全刻蚀条形波导，宽 500 nm，波长 1550 nm，硅和氧化硅都用 Palik。
 
